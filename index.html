@@ -62,6 +62,31 @@ section{padding-left:0;padding-right:0}
 section,footer>div,#contact>div{padding-left:20px!important;padding-right:20px!important}
 }
 @media (max-width:760px){.why-grid{grid-template-columns:minmax(0,1fr)!important}}
+.services-grid{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(280px,1fr);gap:24px;align-items:stretch}
+@media (max-width:960px){.services-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){
+.service-features{grid-template-columns:minmax(0,1fr)!important}
+.service-visual{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;min-height:0!important}
+.service-visual>.service-cta{grid-column:auto!important;flex-wrap:wrap}
+.service-visual>*:not(.service-cta){min-height:160px!important}
+}
+.work-header{display:flex;flex-direction:column;gap:22px;margin-bottom:44px}
+.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+.work-card{all:unset;box-sizing:border-box;cursor:zoom-in;display:flex;flex-direction:column;height:100%;width:100%;border-radius:22px;overflow:hidden;background:#FEF7EA;color:#012965;text-align:left;transition:transform .4s ease, box-shadow .4s ease}
+.work-card:focus-visible{outline:3px solid #ff6b74;outline-offset:3px}
+.work-media{background:#ffffff;padding:16px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.work-media img{width:100%;height:100%;object-fit:contain;display:block;border-radius:8px}
+.work-body{flex:1;padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px}
+.work-credit{font-size:12px;opacity:.7;margin-top:auto;padding-top:6px}
+.work-note{display:flex;flex-direction:column;gap:8px;width:100%;padding-top:20px;border-top:2px solid rgba(254,247,234,.25)}
+.work-note p{max-width:760px}
+@media (max-width:960px){
+.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+.work-header{gap:12px;margin-bottom:32px}
+.work-grid{grid-template-columns:minmax(0,1fr)}
+}
 </style>
 </head>
 <body>
@@ -139,24 +164,24 @@ section,footer>div,#contact>div{padding-left:20px!important;padding-right:20px!i
 <h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(40px, 5vw, 72px); line-height: .95; letter-spacing: -.03em; text-transform: uppercase">What we <span style="color: #C41321">do.</span></h2>
 <p style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.6">We put your business in front of the people most likely to buy, right in their Facebook and Instagram feeds. Eye-catching ads go out. Real enquiries come in.</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
-<article class="card" style="grid-column: span 2; background: #fff; border-radius: 28px; overflow: hidden; display: flex; flex-wrap: wrap; border: 1px solid rgba(1,41,101,.08)">
-<div style="flex: 1 1 340px; padding: 44px; display: flex; flex-direction: column; gap: 22px">
+<div class="services-grid">
+<article class="card" style="background: #fff; border-radius: 28px; overflow: hidden; display: flex; flex-wrap: wrap; border: 1px solid rgba(1,41,101,.08)">
+<div style="flex: 1.05 1 360px; min-width: 0; padding: 40px; display: flex; flex-direction: column; gap: 22px">
 <div style="font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #C41321">OUR OFFERING</div>
-<h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: 38px; line-height: 1; text-transform: uppercase">Meta Advertising &amp; Lead Generation</h3>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.02; text-transform: uppercase">Meta Advertising &amp; Lead Generation</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.6">We plan, create, manage and optimise Facebook and Instagram campaigns that help businesses attract potential customers and generate relevant enquiries.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 20px; font-size: 14px; font-weight: 500">
+<ul class="service-features" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 20px; font-size: 14px; font-weight: 500">
 <li>↗ Campaign strategy</li><li>↗ Audience research &amp; targeting</li><li>↗ Ad creative development</li><li>↗ Setup &amp; management</li><li>↗ Lead generation campaigns</li><li>↗ Monitoring &amp; optimisation</li>
 </ul>
-<a href="#contact" style="font-weight: 700; letter-spacing: .08em; font-size: 14px">KNOW MORE →</a>
+<a href="#contact" style="margin-top: auto; align-self: flex-start; font-weight: 700; letter-spacing: .08em; font-size: 14px">KNOW MORE →</a>
 </div>
-<div style="flex: 1 1 300px; min-height: 380px; background: #f3e9d4; padding: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
-<div style="background: linear-gradient(160deg,#ffb347,#ff5e62); border-radius: 18px; padding: 18px; color: #fff; font-family: Archivo, sans-serif; font-weight: 900; font-size: 22px; line-height: 1; display: flex; align-items: end">YOUR OFFER, IMPOSSIBLE TO MISS.</div>
-<a href="#contact" class="btn" style="background: #1d1d1d; border-radius: 18px; padding: 18px; color: #c6ff4d; text-decoration: none; font-family: Archivo, sans-serif; font-weight: 900; font-size: 20px; line-height: 1; display: flex; flex-direction: column; justify-content: space-between"><span style="font-size: 11px; color: #fff; letter-spacing: .12em">SPONSORED</span>BOOK A FREE CALL →</a>
-<a href="#work" class="btn" style="grid-column: span 2; background: #2a6fdb; border-radius: 18px; padding: 18px; color: #fff; text-decoration: none; font-size: 13px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-weight: 600">Nature of Work We Do</span><span style="background: #fff; color: #2a6fdb; padding: 8px 14px; border-radius: 999px; font-weight: 700">See the ads →</span></a>
+<div class="service-visual" style="flex: 1 1 360px; min-width: 0; min-height: 380px; background: #f3e9d4; padding: 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: 1fr auto; gap: 14px">
+<div style="min-width: 0; min-height: 220px; overflow: hidden; background: linear-gradient(160deg,#ffb347,#ff5e62); border-radius: 18px; padding: 16px; color: #fff; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(14px, 1.2vw, 17px); line-height: 1.08; display: flex; align-items: end; overflow-wrap: break-word">YOUR OFFER, IMPOSSIBLE TO MISS.</div>
+<a href="#contact" class="btn" style="min-width: 0; min-height: 220px; overflow: hidden; background: #1d1d1d; border-radius: 18px; padding: 16px; color: #c6ff4d; text-decoration: none; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(14px, 1.2vw, 17px); line-height: 1.08; display: flex; flex-direction: column; justify-content: space-between; overflow-wrap: break-word"><span style="font-size: 11px; color: #fff; letter-spacing: .12em">SPONSORED</span><span>BOOK A FREE CALL →</span></a>
+<a href="#work" class="btn service-cta" style="grid-column: span 2; min-width: 0; background: #2a6fdb; border-radius: 18px; padding: 16px 18px; color: #fff; text-decoration: none; font-size: 13px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span style="font-weight: 600">Nature of Work We Do</span><span style="background: #fff; color: #2a6fdb; padding: 8px 14px; border-radius: 999px; font-weight: 700; white-space: nowrap; flex-shrink: 0">See the ads →</span></a>
 </div>
 </article>
-<article class="card" style="border: 2px dashed rgba(1,41,101,.25); border-radius: 28px; padding: 44px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 380px">
+<article class="card" style="min-width: 0; border: 2px dashed rgba(1,41,101,.25); border-radius: 28px; padding: 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 380px">
 <div style="font-family: Archivo, sans-serif; font-weight: 900; font-size: 34px; line-height: 1; text-transform: uppercase">More on the way.</div>
 <p style="margin: 0; font-size: 15px; line-height: 1.6">We're starting focused. New services will appear here as Wink Nine grows.</p>
 </article>
@@ -184,14 +209,14 @@ section,footer>div,#contact>div{padding-left:20px!important;padding-right:20px!i
 
 <section id="work" style="background: #012965; color: #FEF7EA; padding: 120px 0">
 <div style="max-width: 1320px; margin: 0 auto; padding: 0 40px">
-<div style="display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 44px">
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(44px, 6vw, 92px); line-height: .9; letter-spacing: -.03em; text-transform: uppercase">Nature of work <span style="color: #ff6b74; font-style: italic">we do</span></h2>
-<div style="max-width: 420px; display: flex; flex-direction: column; gap: 12px">
+<div class="work-header">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 900; font-size: clamp(44px, 6vw, 88px); line-height: .94; letter-spacing: -.03em; text-transform: uppercase">Nature of work <span style="color: #ff6b74; font-style: italic">we do</span></h2>
+<div class="work-note">
 <p style="margin: 0; font-size: 17px; line-height: 1.6; opacity: .9">Facebook and Instagram ads built to get noticed and bring in enquiries. Click any ad to see it larger.</p>
-<p style="margin: 0; font-size: 12px; line-height: 1.55; opacity: .7">Examples shown are ads by other brands from the public Meta Ad Library, to illustrate the style of work. They were not created by Wink Nine.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.55; opacity: .72">Examples shown are ads by other brands from the public Meta Ad Library, to illustrate the style of work. They were not created by Wink Nine.</p>
 </div>
 </div>
-<div id="work-grid" style="columns: 3 300px; column-gap: 20px"></div>
+<div id="work-grid" class="work-grid"></div>
 </div>
 </section>
 
@@ -319,9 +344,9 @@ nav.querySelectorAll('.nav-links a').forEach((a) => a.addEventListener('click', 
 /* ---------- Nature of Work gallery ---------- */
 const grid = document.getElementById('work-grid');
 grid.innerHTML = ADS.map((w, i) => `
-<button type="button" class="card" data-i="${i}" aria-label="Enlarge: ${esc(w.alt)}" style="all: unset; cursor: zoom-in; display: block; break-inside: avoid; margin-bottom: 20px; width: 100%; border-radius: 22px; overflow: hidden; background: #FEF7EA; color: #012965">
-<div style="background: #ffffff; padding: 12px"><img src="${w.src}" alt="${esc(w.alt)}" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 10px"></div>
-<div style="padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 11px; font-weight: 700; letter-spacing: .14em; color: #C41321">${esc(w.kind)}</span><span style="font-family: Archivo; font-weight: 800; font-size: 17px; line-height: 1.3">${esc(w.note)}</span><span style="font-size: 12px; opacity: .7">${esc(w.credit)}</span></div>
+<button type="button" class="card work-card" data-i="${i}" aria-label="Enlarge: ${esc(w.alt)}">
+<div class="work-media"><img src="${w.src}" alt="${esc(w.alt)}" loading="lazy"></div>
+<div class="work-body"><span style="font-size: 11px; font-weight: 700; letter-spacing: .14em; color: #C41321">${esc(w.kind)}</span><span style="font-family: Archivo, sans-serif; font-weight: 800; font-size: 17px; line-height: 1.3">${esc(w.note)}</span><span class="work-credit">${esc(w.credit)}</span></div>
 </button>`).join('');
 
 /* ---------- Lightbox ---------- */
